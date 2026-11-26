@@ -38,6 +38,37 @@
       "sha256": "c5c93aebd9279832ea4ffa8f13a1c807141c3dd813c46fa2f4208b8b9449954f",
       "size": 507907,
       "minMaster": "0.2"
+    },
+    {
+      "id": "just-ride",
+      "title": "Just Ride",
+      "kicker": "MUNDO ABIERTO · 1 JUGADOR",
+      "genre": "Conducción",
+      "description": "Ciudad Laurel es tuya: barrios millonarios, el Barrio del Este de Joe, autódromo, taxi con app y GPS, tiendas por dentro, carros en 3D y motores ilegales. Con día, noche y lluvia.",
+      "accent": "#D9B44A",
+      "pad": {
+        "up": "ArrowUp",
+        "down": "ArrowDown",
+        "left": "ArrowLeft",
+        "right": "ArrowRight",
+        "a": "Enter",
+        "b": "Backspace",
+        "x": "e",
+        "y": " ",
+        "r2": "w",
+        "l2": "s",
+        "l1": "r",
+        "start": "Enter",
+        "select": "t"
+      },
+      "version": "1.0.0",
+      "entry": "index.html",
+      "developer": "Master",
+      "cover": "covers/just-ride.jpg",
+      "size": 963979,
+      "sha256": "8f251b5043fb75a4d5522cece4a160ff83ed34eb5dbb1eb887174d99593ee7ea",
+      "minMaster": "0.2",
+      "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/just-ride-1.0.0/just-ride-1.0.0.zip"
     }
   ]
 }
