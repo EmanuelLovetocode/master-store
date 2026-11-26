@@ -69,6 +69,48 @@
       "sha256": "8f251b5043fb75a4d5522cece4a160ff83ed34eb5dbb1eb887174d99593ee7ea",
       "minMaster": "0.2",
       "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/just-ride-1.0.0/just-ride-1.0.0.zip"
+    },
+    {
+      "id": "just-space",
+      "title": "Just Space",
+      "kicker": "ARCADE ESPACIAL · 1-2 JUGADORES",
+      "genre": "Disparos",
+      "description": "Elige tu nave para siempre y escapa de la Tierra hasta el Agujero Negro. Cinco planetas, jefes gigantes, estilo neón, hangar para mejorar y personalizar, arcade infinito y cooperativo.",
+      "accent": "#B44DFF",
+      "pad": {
+        "up": "ArrowUp",
+        "down": "ArrowDown",
+        "left": "ArrowLeft",
+        "right": "ArrowRight",
+        "a": " ",
+        "b": "x",
+        "x": "c",
+        "y": "c",
+        "r2": " ",
+        "l2": "c",
+        "start": "p"
+      },
+      "pad2": {
+        "up": "w",
+        "down": "s",
+        "left": "a",
+        "right": "d",
+        "a": "f",
+        "b": "g",
+        "x": "h",
+        "y": "h",
+        "r2": "f",
+        "l2": "h",
+        "start": "p"
+      },
+      "version": "1.0.0",
+      "entry": "index.html",
+      "developer": "Master",
+      "cover": "covers/just-space.jpg",
+      "size": 523799,
+      "sha256": "ec542f0813d05115ff69ab64df6175d8c5a16c7f9ac7a37bf70ec292712f4d45",
+      "minMaster": "0.2",
+      "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/just-space-1.0.0/just-space-1.0.0.zip"
     }
   ]
 }
