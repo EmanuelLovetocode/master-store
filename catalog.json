@@ -1,0 +1,43 @@
+{
+  "store": "Master Store",
+  "format": 1,
+  "updated": "2026-11-26",
+  "games": [
+    {
+      "id": "just-city",
+      "title": "Just City",
+      "version": "1.0.0",
+      "entry": "index.html",
+      "kicker": "CONSTRUCCIÓN DE CIUDADES · 1 JUGADOR",
+      "genre": "Estrategia",
+      "developer": "Master",
+      "accent": "#3f8ff0",
+      "description": "Construye tu propia ciudad en 3D desde un terreno vacío: calles, casas, fábricas, tiendas, parques y servicios. Haz feliz a tu gente para crecer de Pueblo a Gran Laurel.",
+      "pad": {
+        "up": "ArrowUp",
+        "down": "ArrowDown",
+        "left": "ArrowLeft",
+        "right": "ArrowRight",
+        "a": "Enter",
+        "b": "Backspace",
+        "x": "r",
+        "y": "m",
+        "l1": "q",
+        "r1": "e",
+        "l2": "z",
+        "r2": "x",
+        "rleft": "q",
+        "rright": "e",
+        "rup": "x",
+        "rdown": "z",
+        "select": "h",
+        "start": "p"
+      },
+      "cover": "covers/just-city.jpg",
+      "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/just-city-1.0.0/just-city-1.0.0.zip",
+      "sha256": "c5c93aebd9279832ea4ffa8f13a1c807141c3dd813c46fa2f4208b8b9449954f",
+      "size": 507907,
+      "minMaster": "0.2"
+    }
+  ]
+}
