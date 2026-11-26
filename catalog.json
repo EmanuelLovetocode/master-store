@@ -111,6 +111,35 @@
       "sha256": "ec542f0813d05115ff69ab64df6175d8c5a16c7f9ac7a37bf70ec292712f4d45",
       "minMaster": "0.2",
       "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/just-space-1.0.0/just-space-1.0.0.zip"
+    },
+    {
+      "id": "masterman",
+      "title": "Masterman",
+      "kicker": "CORREDOR · 1 JUGADOR",
+      "genre": "Acción",
+      "description": "El héroe de Master corre por Ciudad Laurel para devolver los controles perdidos. Esquiva autos, salta vallas, entra a las alcantarillas, huye de la bola gigante y... ¡cuidado con Doña Rosa!",
+      "accent": "#E9B949",
+      "pad": {
+        "up": "ArrowUp",
+        "down": "ArrowDown",
+        "left": "ArrowLeft",
+        "right": "ArrowRight",
+        "a": " ",
+        "b": "x",
+        "x": "c",
+        "y": " ",
+        "r2": " ",
+        "l2": "c",
+        "start": "p"
+      },
+      "version": "1.0.0",
+      "entry": "index.html",
+      "developer": "Master",
+      "cover": "covers/masterman.jpg",
+      "size": 555818,
+      "sha256": "108fdcfc903a1dd59d0551cd6172e28988dd0418ab7b6c9acc49b3613528e7ea",
+      "minMaster": "0.2",
+      "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/masterman-1.0.0/masterman-1.0.0.zip"
     }
   ]
 }
