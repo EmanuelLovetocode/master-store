@@ -141,5 +141,28 @@
       "minMaster": "0.2",
       "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/just-ride-1.0.1/just-ride-1.0.1.zip"
     }
-  ]
+  ],
+  "installers": {
+    "windows": {
+      "url": "https://github.com/EmanuelLovetocode/master-store/releases/download/descargas/Master-windows.exe",
+      "size": 84137317,
+      "sha256": "37cb5089592fc94abfd03036e0afacd0fb7e15167aacdb62db29bd1836416f71"
+    },
+    "linux": {
+      "url": "https://github.com/EmanuelLovetocode/master-store/releases/download/descargas/Master-linux.AppImage",
+      "size": 110925441,
+      "sha256": "a13d613ae9b85f072764e2c4007c554656e0886fc7dc1b906dbc2f947da2c406"
+    },
+    "mac": {
+      "url": "https://github.com/EmanuelLovetocode/master-store/releases/download/descargas/Master-mac.dmg",
+      "size": 4893947,
+      "sha256": "ba8b4b790730779c191786d7f6b0081a24ea2b71fabd1b7cd68f4daba445a1ee"
+    },
+    "version": "1.0.0",
+    "date": "2026-11-26"
+  },
+  "shell": {
+    "version": 1,
+    "page": "https://emanuellovetocode.github.io/master-store/"
+  }
 }
