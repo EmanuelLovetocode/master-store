@@ -1,7 +1,7 @@
 {
   "store": "Master Store",
   "format": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-11-27",
   "games": [
     {
       "id": "just-city",
@@ -115,7 +115,7 @@
       "title": "Just Ride",
       "kicker": "MUNDO ABIERTO · 1 JUGADOR",
       "genre": "Conducción",
-      "description": "Ciudad Laurel es tuya: barrios millonarios, el Barrio del Este de Joe, autódromo, taxi con app y GPS, tiendas por dentro, carros en 3D y motores ilegales. Con día, noche y lluvia.",
+      "description": "Ciudad Laurel es tuya, ahora el doble de grande: playa, puerto, aeropuerto y casino. Corre el Campeonato Laurel, compra 9 casas con interior propio, maneja carros de lujo y vive una ciudad llena de vida, de día y de noche.",
       "accent": "#D9B44A",
       "pad": {
         "up": "ArrowUp",
@@ -132,14 +132,14 @@
         "start": "Enter",
         "select": "t"
       },
-      "version": "1.0.1",
+      "version": "1.1.0",
       "entry": "index.html",
       "developer": "Master",
       "cover": "covers/just-ride.jpg",
-      "size": 964018,
-      "sha256": "28447ad29112b9839fa83300a615d4f6e57d9199a33627f8eeeb6571f5b76645",
+      "size": 1026789,
+      "sha256": "1dce9c8a57809b7ad56b130ce514230520b3e0e9efe1c0fbb01eb64a463f4215",
       "minMaster": "0.2",
-      "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/just-ride-1.0.1/just-ride-1.0.1.zip"
+      "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/just-ride-1.1.0/just-ride-1.1.0.zip"
     }
   ],
   "installers": {
