@@ -161,14 +161,14 @@
         "l2": " ",
         "start": "p"
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "entry": "index.html",
       "developer": "Master",
       "cover": "covers/just-slide.jpg",
-      "size": 8095752,
-      "sha256": "9a313df368533dad9c7245ed8b32bbda40842f1f0023b59a01b0fdbe59784bd1",
+      "size": 8442105,
+      "sha256": "6c0dbc35f92f6a7d24e7b87cf25b099ed1b9ed50a29d8c5a742a656b6f97eb2d",
       "minMaster": "0.2",
-      "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/just-slide-1.0.0/just-slide-1.0.0.zip"
+      "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/just-slide-1.0.1/just-slide-1.0.1.zip"
     }
   ],
   "installers": {
