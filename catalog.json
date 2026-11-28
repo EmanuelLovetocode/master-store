@@ -1,7 +1,7 @@
 {
   "store": "Master Store",
   "format": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "games": [
     {
       "id": "just-city",
@@ -146,7 +146,7 @@
       "title": "Just Slide",
       "kicker": "AVENTURA 3D · 1 JUGADOR",
       "genre": "Deslizamiento",
-      "description": "Pipo, un pingüino de mejillas rosadas, se desliza en su disco por los Canales de Laurel: sube por las paredes, vuela por las rampas, esquiva tiburones, encadena rachas de ¡Por poco!, cruza el túnel remolino y escapa de la Barcaza Tragona. Un pueblo lleno de vida, hecho en Unity.",
+      "description": "Pipo se desliza en su disco por tres mundos: los Canales de Laurel, el Valle de la Cosecha (con trigo que se corta a su paso) y la Ribera de los Cerezos, con su Gran Remolino y el Koi Gigante. Además, el nuevo Modo Infinito: ¿hasta dónde llegas con 3 vidas? Vuela por rampas con luces, encadena rachas de ¡Por poco! y gasta tus monedas en la tienda: discos con poderes y los amigos de Pipo. Hecho en Unity.",
       "accent": "#1B8CFF",
       "pad": {
         "up": "ArrowUp",
@@ -161,14 +161,14 @@
         "l2": " ",
         "start": "p"
       },
-      "version": "1.0.1",
+      "version": "1.2.0",
       "entry": "index.html",
       "developer": "Master",
       "cover": "covers/just-slide.jpg",
-      "size": 8442105,
-      "sha256": "6c0dbc35f92f6a7d24e7b87cf25b099ed1b9ed50a29d8c5a742a656b6f97eb2d",
+      "size": 10971812,
+      "sha256": "453661e5e862678d0f2efe5c78be636c135c37d31ba142a3b87d9e5232daea4d",
       "minMaster": "0.2",
-      "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/just-slide-1.0.1/just-slide-1.0.1.zip"
+      "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/just-slide-1.2.0/just-slide-1.2.0.zip"
     }
   ],
   "installers": {
