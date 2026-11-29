@@ -194,24 +194,24 @@
   "installers": {
     "windows": {
       "url": "https://github.com/EmanuelLovetocode/master-store/releases/download/descargas/Master-windows.exe",
-      "size": 84137317,
-      "sha256": "37cb5089592fc94abfd03036e0afacd0fb7e15167aacdb62db29bd1836416f71"
+      "size": 84874332,
+      "sha256": "46dfa611594389c0da979fea02c6a195233476584e2abb9a9c4c399218367748"
     },
     "linux": {
       "url": "https://github.com/EmanuelLovetocode/master-store/releases/download/descargas/Master-linux.AppImage",
-      "size": 110925441,
-      "sha256": "a13d613ae9b85f072764e2c4007c554656e0886fc7dc1b906dbc2f947da2c406"
+      "size": 111671602,
+      "sha256": "34ece8c1207e0261f3af769f5b023130263c3c627b45b5c9bbd7aba739a89836"
     },
     "mac": {
       "url": "https://github.com/EmanuelLovetocode/master-store/releases/download/descargas/Master-mac.dmg",
-      "size": 4893947,
-      "sha256": "ba8b4b790730779c191786d7f6b0081a24ea2b71fabd1b7cd68f4daba445a1ee"
+      "size": 16120928,
+      "sha256": "425cffdbd7bea1bdc22829477531b228cddb7c9f4847c38dcc9340528207ae51"
     },
     "version": "1.0.0",
-    "date": "2026-11-26"
+    "date": "2026-11-29"
   },
   "shell": {
-    "version": 1,
+    "version": 2,
     "page": "https://emanuellovetocode.github.io/master-store/"
   }
 }
