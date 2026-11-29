@@ -43,7 +43,7 @@ def main():
     e = catalog_entry(gid)
     ver = sys.argv[2] if len(sys.argv) > 2 else (e.get('version', '1.0') + '.0' if e.get('version', '1.0').count('.') == 1 else e.get('version'))
     gdir = os.path.join(APP, 'games', gid)
-    man = {k: e[k] for k in ('id', 'title', 'kicker', 'genre', 'description', 'accent', 'pad', 'pad2') if k in e}
+    man = {k: e[k] for k in ('id', 'title', 'kicker', 'genre', 'description', 'accent', 'pad', 'pad2', 'kind', 'web', 'ua', 'minShell') if k in e}
     man.update(version=ver, entry='index.html', developer='Master')
     json.dump(man, open(os.path.join(gdir, 'master.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 

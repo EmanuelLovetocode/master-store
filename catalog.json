@@ -1,7 +1,7 @@
 {
   "store": "Master Store",
   "format": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "games": [
     {
       "id": "just-space",
@@ -169,6 +169,26 @@
       "sha256": "b4d3ce36c9c2f364a68c3ceef9dd0470bb33c7c3b0591fcca5da1d1192e0f4e1",
       "minMaster": "0.2",
       "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/just-city-1.1.0/just-city-1.1.0.zip"
+    },
+    {
+      "id": "youtube",
+      "title": "YouTube",
+      "kicker": "APP · VIDEOS",
+      "genre": "App",
+      "description": "YouTube en su versión para tele, dentro de Master y manejado con tu control. Inicia sesión con un código desde tu celular o mira como invitado. ✕ elegir · ◯ volver · □ pausa · △ buscar · L1/R1 −10 s/+10 s · botón PS o L3+R3 para volver a Master.",
+      "accent": "#FF2A2A",
+      "kind": "app",
+      "web": "https://www.youtube.com/tv",
+      "ua": "tv",
+      "minShell": 2,
+      "version": "1.0.0",
+      "entry": "index.html",
+      "developer": "Master",
+      "cover": "covers/youtube.jpg",
+      "size": 30197,
+      "sha256": "10a238f3c04b2152535806136356f02b8bbca058e06dd8e5121940c874a512df",
+      "minMaster": "0.2",
+      "download": "https://github.com/EmanuelLovetocode/master-store/releases/download/youtube-1.0.0/youtube-1.0.0.zip"
     }
   ],
   "installers": {
